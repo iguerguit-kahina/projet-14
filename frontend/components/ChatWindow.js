@@ -185,7 +185,7 @@ export default function ChatWindow({ chatId, onChatCreated }) {
                 />
             )}
             {/* Les messages */}
-            <section ref={sectionRef} aria-label="Discussion" className="flex-1 overflow-y-auto bg-[#e6e6f0] p-8">
+            <section ref={sectionRef} aria-label="Discussion" className="relative flex-1 overflow-y-auto bg-[#e6e6f0] p-8">
                 {isLoading && <p className="text-gray-500">Chargement de la discussion...</p>}
 
                 {!isLoading && messages.length === 0 && <WelcomeCard />}
