@@ -14,14 +14,7 @@ récents, puis génère une revue de presse structurée à partir de la discussi
 
 ## Vue d'ensemble
 
-```mermaid
-flowchart LR
-    U[Utilisateur] --> F[Frontend Next.js<br/>Vercel]
-    F -- "requêtes HTTP + badge JWT" --> B[Backend FastAPI<br/>Railway]
-    B --> DB[(PostgreSQL<br/>Railway)]
-    B --> M[Mistral<br/>via PydanticAI]
-    B --> W[World News API]
-```
+![Schéma de l'architecture : Utilisateur → Frontend Next.js (Vercel) → Backend FastAPI (Railway) → PostgreSQL, Mistral, World News API](architecture.webp)
 
 - Le **frontend** affiche l'interface et envoie les demandes au backend, avec le badge JWT de l'utilisateur.
 - Le **backend** vérifie le badge, lit et enregistre les données dans **PostgreSQL**, appelle le LLM **Mistral** (avec **PydanticAI**) et récupère les articles avec **World News API**.
