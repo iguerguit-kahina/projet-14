@@ -71,7 +71,7 @@ export default function HomePage() {
   }
 
   return (
-    <div className="flex h-screen">
+    <div className="flex h-screen overflow-hidden">
       {/* La colonne de gauche */}
       <Sidebar
         chats={chats}
